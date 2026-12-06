@@ -1,6 +1,7 @@
 # 줍줍(무순위·잔여세대) 청약 공고 자동 갱신
 # 하루 세 번(한국시간 07:10, 12:10, 18:10) 청약홈 공개 화면에서 공고를 모아 data/lots.json 을 갱신해요.
 # 앱(웹 https://jupjup-today.pages.dev)은 이 파일의 raw 주소를 읽어요.
+# 새 수도권 공고와 아침(07:10) 일정 요약은 텔레그램 채널 @jupjup_today 로 보내요(scripts/notify.py, data/notified.json).
 name: 줍줍 공고 자동 갱신
 
 on:
@@ -30,15 +31,23 @@ jobs:
         run: |
           pip install --quiet requests
           python scripts/build_lots.py data/lots.json
+      - name: 텔레그램 알림 (@jupjup_today)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/notify.py data/lots.json
       - name: 바뀐 내용이 있으면 저장
         run: |
-          if git diff --quiet -- data/lots.json; then
+          git add -N data/notified.json 2>/dev/null || true
+          if git diff --quiet -- data/lots.json data/notified.json; then
             echo "바뀐 내용이 없어요"
             exit 0
           fi
           git config user.name "jupjup-bot"
           git config user.email "jupjup-bot@users.noreply.github.com"
           git add data/lots.json
+          if [ -f data/notified.json ]; then git add data/notified.json; fi
           git commit -m "줍줍 공고 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git pull --rebase --quiet || true
           git push
