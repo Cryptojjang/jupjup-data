@@ -1,0 +1,1362 @@
+{
+ "updatedAt": "2026-12-06 13:34",
+ "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
+ "items": [
+  {
+   "id": "2026940249-2026940249",
+   "houseNo": "2026940249",
+   "pblancNo": "2026940249",
+   "name": "야목역 서희스타힐스 그랜드힐(조합원 취소분)(2차)",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 화성특례시 효행구 비봉면 구포리 614-18번지 일원",
+   "pblancDate": "2026-11-13",
+   "rceptStart": "2026-11-17",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-26",
+   "contractStart": "2026-11-27",
+   "contractEnd": "2026-11-27",
+   "households": 13,
+   "developer": "비봉지역주택조합",
+   "phone": "1551-2148",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9501A",
+     "area": 84.9501,
+     "households": 7,
+     "priceMax": 57600
+    },
+    {
+     "type": "084.9553B",
+     "area": 84.9553,
+     "households": 6,
+     "priceMax": 56600
+    }
+   ]
+  },
+  {
+   "id": "2026940260-2026940260",
+   "houseNo": "2026940260",
+   "pblancNo": "2026940260",
+   "name": "더샵 분당센트로(7차)",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 성남시 분당구 미금로 66",
+   "pblancDate": "2026-11-17",
+   "rceptStart": "2026-11-20",
+   "rceptEnd": "2026-11-24",
+   "winnerDate": "2026-11-27",
+   "contractStart": "2026-11-28",
+   "contractEnd": "2026-11-28",
+   "households": 6,
+   "developer": "무지개마을4단지리모델링주택조합",
+   "phone": "1833-5255",
+   "homepage": null,
+   "models": [
+    {
+     "type": "078.4400N",
+     "area": 78.44,
+     "households": 5,
+     "priceMax": 196300
+    },
+    {
+     "type": "084.0800N",
+     "area": 84.08,
+     "households": 1,
+     "priceMax": 205900
+    }
+   ]
+  },
+  {
+   "id": "2026940261-2026940261",
+   "houseNo": "2026940261",
+   "pblancNo": "2026940261",
+   "name": "e편한세상 헤이리",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 파주시 탄현면 헤이리로 372",
+   "pblancDate": "2026-11-19",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-27",
+   "contractStart": "2026-12-05",
+   "contractEnd": "2026-12-05",
+   "households": 15,
+   "developer": "신한자산신탁(주)",
+   "phone": "031-941-7740",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9820A",
+     "area": 84.982,
+     "households": 3,
+     "priceMax": 43600
+    },
+    {
+     "type": "084.9563B",
+     "area": 84.9563,
+     "households": 12,
+     "priceMax": 43100
+    }
+   ]
+  },
+  {
+   "id": "2026910292-2026910292",
+   "houseNo": "2026910292",
+   "pblancNo": "2026910292",
+   "name": "검암역 푸르지오 프라베뉴 (B-1BL) 공공분양주택",
+   "kind": "무순위",
+   "sido": "인천",
+   "address": "인천광역시 서해구 인천검암역세권 공공주택지구 내 B-1BL",
+   "pblancDate": "2026-11-18",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-30",
+   "contractStart": "2026-12-04",
+   "contractEnd": "2026-12-04",
+   "households": 9,
+   "developer": "인천도시공사,(주)대우건설,동부건설(주),(주)비에스한양,경화건설(주),브니엘네이처(주)",
+   "phone": "1800-0441",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.4783B",
+     "area": 84.4783,
+     "households": 7,
+     "priceMax": null
+    },
+    {
+     "type": "084.9219C",
+     "area": 84.9219,
+     "households": 2,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940255-2026940255",
+   "houseNo": "2026940255",
+   "pblancNo": "2026940255",
+   "name": "광명 시티프라디움 에듀하임",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
+   "pblancDate": "2026-11-18",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-26",
+   "contractStart": "2026-11-28",
+   "contractEnd": "2026-11-28",
+   "households": 30,
+   "developer": "(주)시티글로벌",
+   "phone": "1899-6851",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.8481A",
+     "area": 84.8481,
+     "households": 6,
+     "priceMax": 117500
+    },
+    {
+     "type": "084.9558C",
+     "area": 84.9558,
+     "households": 13,
+     "priceMax": 118000
+    },
+    {
+     "type": "084.9149E",
+     "area": 84.9149,
+     "households": 11,
+     "priceMax": 118000
+    }
+   ]
+  },
+  {
+   "id": "2026930046-2026930046",
+   "houseNo": "2026930046",
+   "pblancNo": "2026930046",
+   "name": "광주 송정 중흥S-클래스 파크뷰",
+   "kind": "불법행위 재공급",
+   "sido": "경기",
+   "address": "",
+   "pblancDate": "2026-11-18",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-26",
+   "contractStart": "2026-12-03",
+   "contractEnd": "2026-12-03",
+   "households": 2,
+   "developer": "송정파크 주식회사",
+   "phone": "031-216-3840",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.8670A",
+     "area": 59.867,
+     "households": 41668,
+     "priceMax": null
+    },
+    {
+     "type": "059.7670C",
+     "area": 59.767,
+     "households": 40968,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910295-2026910295",
+   "houseNo": "2026910295",
+   "pblancNo": "2026910295",
+   "name": "연제갤러리자이",
+   "kind": "무순위",
+   "sido": "부산",
+   "address": "부산광역시 연제구 연산동 1123-1번지",
+   "pblancDate": "2026-11-18",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-26",
+   "contractStart": "2026-12-03",
+   "contractEnd": "2026-12-03",
+   "households": 315,
+   "developer": "지에스건설(주)",
+   "phone": "1833-5755",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9587A",
+     "area": 84.9587,
+     "households": 53,
+     "priceMax": null
+    },
+    {
+     "type": "084.9052B",
+     "area": 84.9052,
+     "households": 81,
+     "priceMax": null
+    },
+    {
+     "type": "084.8780C",
+     "area": 84.878,
+     "households": 26,
+     "priceMax": null
+    },
+    {
+     "type": "084.7933D",
+     "area": 84.7933,
+     "households": 155,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026930045-2026930045",
+   "houseNo": "2026930045",
+   "pblancNo": "2026930045",
+   "name": "잠실 래미안아이파크",
+   "kind": "불법행위 재공급",
+   "sido": "서울",
+   "address": "",
+   "pblancDate": "2026-11-17",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-24",
+   "winnerDate": "2026-11-27",
+   "contractStart": "2026-12-04",
+   "contractEnd": "2026-12-04",
+   "households": 3,
+   "developer": "잠실진주아파트주택재건축정비사업조합",
+   "phone": "02-6416-7795",
+   "homepage": null,
+   "models": [
+    {
+     "type": "043.7300",
+     "area": 43.73,
+     "households": 110548,
+     "priceMax": null
+    },
+    {
+     "type": "059.4700A",
+     "area": 59.47,
+     "households": 157939,
+     "priceMax": null
+    },
+    {
+     "type": "084.9600D",
+     "area": 84.96,
+     "households": 185607,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910296-2026910296",
+   "houseNo": "2026910296",
+   "pblancNo": "2026910296",
+   "name": "힐스테이트 거제시그니처(1회차)",
+   "kind": "무순위",
+   "sido": "경남",
+   "address": "경상남도 거제시 옥포동 1670번지 일원",
+   "pblancDate": "2026-11-16",
+   "rceptStart": "2026-11-23",
+   "rceptEnd": "2026-11-23",
+   "winnerDate": "2026-11-26",
+   "contractStart": "2026-12-02",
+   "contractEnd": "2026-12-02",
+   "households": 129,
+   "developer": "(주)옥포드림파크피에프브이",
+   "phone": "1811-1100",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9469B",
+     "area": 84.9469,
+     "households": 97,
+     "priceMax": null
+    },
+    {
+     "type": "112.9922A",
+     "area": 112.9922,
+     "households": 17,
+     "priceMax": null
+    },
+    {
+     "type": "132.9820A",
+     "area": 132.982,
+     "households": 13,
+     "priceMax": null
+    },
+    {
+     "type": "138.9652P",
+     "area": 138.9652,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "165.9676P",
+     "area": 165.9676,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940257-2026940257",
+   "houseNo": "2026940257",
+   "pblancNo": "2026940257",
+   "name": "강동한강 디에트르",
+   "kind": "임의공급",
+   "sido": "서울",
+   "address": "서울특별시 강동구 암사동 447-8번지",
+   "pblancDate": "2026-11-19",
+   "rceptStart": "2026-11-24",
+   "rceptEnd": "2026-11-25",
+   "winnerDate": "2026-11-30",
+   "contractStart": "2026-12-01",
+   "contractEnd": "2026-12-02",
+   "households": 13,
+   "developer": "대명아파트가로주택정비사업조합",
+   "phone": "02-427-1192",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.5900B",
+     "area": 59.59,
+     "households": 10,
+     "priceMax": 113500
+    },
+    {
+     "type": "079.7500A",
+     "area": 79.75,
+     "households": 2,
+     "priceMax": 141500
+    },
+    {
+     "type": "080.1500A",
+     "area": 80.15,
+     "households": 1,
+     "priceMax": 139500
+    }
+   ]
+  },
+  {
+   "id": "2026910300-2026910300",
+   "houseNo": "2026910300",
+   "pblancNo": "2026910300",
+   "name": "산곡역자이힐스테이트앤하늘채",
+   "kind": "무순위",
+   "sido": "인천",
+   "address": "인천광역시 부평구 산곡동 10번지 일원(산곡6 주택재개발정비사업)",
+   "pblancDate": "2026-11-19",
+   "rceptStart": "2026-11-24",
+   "rceptEnd": "2026-11-24",
+   "winnerDate": "2026-11-27",
+   "contractStart": "2026-12-01",
+   "contractEnd": "2026-12-01",
+   "households": 550,
+   "developer": "산곡6주택재개발정비사업조합",
+   "phone": "1833-2563",
+   "homepage": null,
+   "models": [
+    {
+     "type": "050.2600A",
+     "area": 50.26,
+     "households": 92,
+     "priceMax": null
+    },
+    {
+     "type": "050.2600B",
+     "area": 50.26,
+     "households": 28,
+     "priceMax": null
+    },
+    {
+     "type": "059.9900B",
+     "area": 59.99,
+     "households": 230,
+     "priceMax": null
+    },
+    {
+     "type": "075.5600A",
+     "area": 75.56,
+     "households": 96,
+     "priceMax": null
+    },
+    {
+     "type": "075.6200B",
+     "area": 75.62,
+     "households": 47,
+     "priceMax": null
+    },
+    {
+     "type": "084.9200A",
+     "area": 84.92,
+     "households": 16,
+     "priceMax": null
+    },
+    {
+     "type": "084.9800B",
+     "area": 84.98,
+     "households": 41,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940264-2026940264",
+   "houseNo": "2026940264",
+   "pblancNo": "2026940264",
+   "name": "용인 고림 동문 디 이스트",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 용인시 처인구 고림동 620번지 일원",
+   "pblancDate": "2026-11-20",
+   "rceptStart": "2026-11-24",
+   "rceptEnd": "2026-11-24",
+   "winnerDate": "2026-11-27",
+   "contractStart": "2026-11-30",
+   "contractEnd": "2026-11-30",
+   "households": 23,
+   "developer": "신영부동산신탁 주식회사",
+   "phone": "031-276-0525",
+   "homepage": null,
+   "models": [
+    {
+     "type": "075.7753A",
+     "area": 75.7753,
+     "households": 9,
+     "priceMax": 67770
+    },
+    {
+     "type": "075.7218B",
+     "area": 75.7218,
+     "households": 4,
+     "priceMax": 66930
+    },
+    {
+     "type": "084.7910A",
+     "area": 84.791,
+     "households": 6,
+     "priceMax": 71570
+    },
+    {
+     "type": "084.7677B",
+     "area": 84.7677,
+     "households": 4,
+     "priceMax": 70570
+    }
+   ]
+  },
+  {
+   "id": "2026940259-2026940259",
+   "houseNo": "2026940259",
+   "pblancNo": "2026940259",
+   "name": "음성자이 센트럴시티",
+   "kind": "임의공급",
+   "sido": "충북",
+   "address": "충청북도 음성군 금왕읍 무극로 243-15 (음성자이센트럴시티)",
+   "pblancDate": "2026-11-20",
+   "rceptStart": "2026-11-24",
+   "rceptEnd": "2026-11-25",
+   "winnerDate": "2026-11-30",
+   "contractStart": "2026-12-07",
+   "contractEnd": "2026-12-07",
+   "households": 30,
+   "developer": "주식회사 하나자산신탁",
+   "phone": "1544-9548",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9844A",
+     "area": 84.9844,
+     "households": 9,
+     "priceMax": 39500
+    },
+    {
+     "type": "084.9829B",
+     "area": 84.9829,
+     "households": 15,
+     "priceMax": 38700
+    },
+    {
+     "type": "084.9959C",
+     "area": 84.9959,
+     "households": 1,
+     "priceMax": 37900
+    },
+    {
+     "type": "101.9684A",
+     "area": 101.9684,
+     "households": 4,
+     "priceMax": 46700
+    },
+    {
+     "type": "101.9699B",
+     "area": 101.9699,
+     "households": 1,
+     "priceMax": 48200
+    }
+   ]
+  },
+  {
+   "id": "2026910307-2026910307",
+   "houseNo": "2026910307",
+   "pblancNo": "2026910307",
+   "name": "인천 검단신도시 AB13블록 호반써밋Ⅲ",
+   "kind": "무순위",
+   "sido": "인천",
+   "address": "인천 검단신도시 AB13블록 호반써밋 아라 (인천광역시 검단구 이음4로 101)",
+   "pblancDate": "2026-11-19",
+   "rceptStart": "2026-11-24",
+   "rceptEnd": "2026-11-24",
+   "winnerDate": "2026-11-27",
+   "contractStart": "2026-12-07",
+   "contractEnd": "2026-12-07",
+   "households": 1,
+   "developer": "티에스리빙 주식회사",
+   "phone": "1670-1331",
+   "homepage": null,
+   "models": [
+    {
+     "type": "097.9655P",
+     "area": 97.9655,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940258-2026940258",
+   "houseNo": "2026940258",
+   "pblancNo": "2026940258",
+   "name": "중앙하이츠 원종역(4차)",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 부천시 오정구 원종동 276-2",
+   "pblancDate": "2026-11-20",
+   "rceptStart": "2026-11-24",
+   "rceptEnd": "2026-11-26",
+   "winnerDate": "2026-12-01",
+   "contractStart": "2026-12-08",
+   "contractEnd": "2026-12-08",
+   "households": 10,
+   "developer": "원종동성락아파트 가로주택정비사업조합",
+   "phone": "032-678-2399",
+   "homepage": null,
+   "models": [
+    {
+     "type": "060.2700E",
+     "area": 60.27,
+     "households": 2,
+     "priceMax": 46200
+    },
+    {
+     "type": "063.7900H",
+     "area": 63.79,
+     "households": 5,
+     "priceMax": 51340
+    },
+    {
+     "type": "068.1800F",
+     "area": 68.18,
+     "households": 3,
+     "priceMax": 52700
+    }
+   ]
+  },
+  {
+   "id": "2026910306-2026910306",
+   "houseNo": "2026910306",
+   "pblancNo": "2026910306",
+   "name": "광안센텀 비스타동원(조합원 취소분)",
+   "kind": "무순위",
+   "sido": "부산",
+   "address": "부산광역시 수영구 광안동 971",
+   "pblancDate": "2026-11-20",
+   "rceptStart": "2026-11-25",
+   "rceptEnd": "2026-11-25",
+   "winnerDate": "2026-11-30",
+   "contractStart": "2026-12-04",
+   "contractEnd": "2026-12-04",
+   "households": 39,
+   "developer": "광안지역주택조합",
+   "phone": "051-741-3300",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9823",
+     "area": 59.9823,
+     "households": 13,
+     "priceMax": null
+    },
+    {
+     "type": "059.9782C",
+     "area": 59.9782,
+     "households": 5,
+     "priceMax": null
+    },
+    {
+     "type": "084.9620A",
+     "area": 84.962,
+     "households": 17,
+     "priceMax": null
+    },
+    {
+     "type": "084.9413B",
+     "area": 84.9413,
+     "households": 4,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910298-2026910298",
+   "houseNo": "2026910298",
+   "pblancNo": "2026910298",
+   "name": "한양립스 에듀포레(조합원 취소분)",
+   "kind": "무순위",
+   "sido": "광주",
+   "address": "전남광주통합특별시 광산구 하산동 269번지 일원",
+   "pblancDate": "2026-11-20",
+   "rceptStart": "2026-11-25",
+   "rceptEnd": "2026-11-25",
+   "winnerDate": "2026-11-30",
+   "contractStart": "2026-12-02",
+   "contractEnd": "2026-12-02",
+   "households": 4,
+   "developer": "송정리버파크지역주택조합",
+   "phone": "062-946-5552",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9680A",
+     "area": 84.968,
+     "households": 3,
+     "priceMax": null
+    },
+    {
+     "type": "089.5130A",
+     "area": 89.513,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910304-2026910304",
+   "houseNo": "2026910304",
+   "pblancNo": "2026910304",
+   "name": "더샵 분당하이스트(2차)",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 성남시 분당구 정자동 90번지",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-11-30",
+   "rceptEnd": "2026-11-30",
+   "winnerDate": "2026-12-03",
+   "contractStart": "2026-12-05",
+   "contractEnd": "2026-12-05",
+   "households": 34,
+   "developer": "느티마을4단지 리모델링주택조합",
+   "phone": "1800-1430",
+   "homepage": null,
+   "models": [
+    {
+     "type": "074.0000A",
+     "area": 74.0,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "074.4400D",
+     "area": 74.44,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "084.0000A",
+     "area": 84.0,
+     "households": 18,
+     "priceMax": null
+    },
+    {
+     "type": "084.0000C",
+     "area": 84.0,
+     "households": 2,
+     "priceMax": null
+    },
+    {
+     "type": "084.6400G",
+     "area": 84.64,
+     "households": 12,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026930048-2026930048",
+   "houseNo": "2026930048",
+   "pblancNo": "2026930048",
+   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
+   "kind": "불법행위 재공급",
+   "sido": "경기",
+   "address": "",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-11-30",
+   "rceptEnd": "2026-11-30",
+   "winnerDate": "2026-12-03",
+   "contractStart": "2026-12-10",
+   "contractEnd": "2026-12-10",
+   "households": 1,
+   "developer": "주식회사 하이아트이앤씨",
+   "phone": "02-3468-7746",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9676A",
+     "area": 84.9676,
+     "households": 55320,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910303-2026910303",
+   "houseNo": "2026910303",
+   "pblancNo": "2026910303",
+   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 화성시 동탄구 동탄신리천로8길 17, 동탄신도시 금강펜테리움 7차 센트럴파크",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-11-30",
+   "rceptEnd": "2026-11-30",
+   "winnerDate": "2026-12-03",
+   "contractStart": "2026-12-10",
+   "contractEnd": "2026-12-10",
+   "households": 4,
+   "developer": "주식회사 하이아트이앤씨",
+   "phone": "02-3468-7746",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9676A",
+     "area": 84.9676,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "084.9264B",
+     "area": 84.9264,
+     "households": 3,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910294-2026910294",
+   "houseNo": "2026910294",
+   "pblancNo": "2026910294",
+   "name": "신분평 에피트 더웨이시티",
+   "kind": "무순위",
+   "sido": "충북",
+   "address": "충청북도 청주시 서원구 장성동 135번지 일원(장성지구 A2블럭)",
+   "pblancDate": "2026-11-25",
+   "rceptStart": "2026-11-30",
+   "rceptEnd": "2026-11-30",
+   "winnerDate": "2026-12-03",
+   "contractStart": "2026-12-04",
+   "contractEnd": "2026-12-04",
+   "households": 395,
+   "developer": "유한회사 에이치엠서빈",
+   "phone": "1533-6700",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9960B",
+     "area": 59.996,
+     "households": 24,
+     "priceMax": null
+    },
+    {
+     "type": "075.7230A",
+     "area": 75.723,
+     "households": 41,
+     "priceMax": null
+    },
+    {
+     "type": "084.9568A",
+     "area": 84.9568,
+     "households": 254,
+     "priceMax": null
+    },
+    {
+     "type": "112.8127",
+     "area": 112.8127,
+     "households": 76,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910289-2026910289",
+   "houseNo": "2026910289",
+   "pblancNo": "2026910289",
+   "name": "이안 엑소디움 에이펙스",
+   "kind": "무순위",
+   "sido": "대구",
+   "address": "대구광역시 달서구 감삼동 599-51 (도로명주소 : 대구광역시 달서구 달구벌대로 1514)",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-11-30",
+   "rceptEnd": "2026-11-30",
+   "winnerDate": "2026-12-03",
+   "contractStart": "2026-12-10",
+   "contractEnd": "2026-12-10",
+   "households": 6,
+   "developer": "(주)위성도시건설",
+   "phone": "1544-9508",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.8856A",
+     "area": 84.8856,
+     "households": 2,
+     "priceMax": null
+    },
+    {
+     "type": "084.9465B",
+     "area": 84.9465,
+     "households": 3,
+     "priceMax": null
+    },
+    {
+     "type": "084.9213C",
+     "area": 84.9213,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910305-2026910305",
+   "houseNo": "2026910305",
+   "pblancNo": "2026910305",
+   "name": "판교TH212(2차)",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 성남시 분당구 판교대장지구 B2, B3BL",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-11-30",
+   "rceptEnd": "2026-11-30",
+   "winnerDate": "2026-12-03",
+   "contractStart": "2026-12-10",
+   "contractEnd": "2026-12-10",
+   "households": 1,
+   "developer": "(주)하이아트",
+   "phone": "02-3468-7746",
+   "homepage": null,
+   "models": [
+    {
+     "type": "128.8329C",
+     "area": 128.8329,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910301-2026910301",
+   "houseNo": "2026910301",
+   "pblancNo": "2026910301",
+   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 이천시 안흥동 279-1번지 일원",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-12-01",
+   "rceptEnd": "2026-12-01",
+   "winnerDate": "2026-12-04",
+   "contractStart": "2026-12-08",
+   "contractEnd": "2026-12-08",
+   "households": 3,
+   "developer": "안흥동 지역주택조합",
+   "phone": "1577-6803",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9800A",
+     "area": 84.98,
+     "households": 2,
+     "priceMax": null
+    },
+    {
+     "type": "084.9900C",
+     "area": 84.99,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910302-2026910302",
+   "houseNo": "2026910302",
+   "pblancNo": "2026910302",
+   "name": "한화포레나 영흥숲(4차)",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 수원시 영통구 원천동 333-1번지 일원",
+   "pblancDate": "2026-11-23",
+   "rceptStart": "2026-12-01",
+   "rceptEnd": "2026-12-01",
+   "winnerDate": "2026-12-04",
+   "contractStart": "2026-12-11",
+   "contractEnd": "2026-12-11",
+   "households": 2,
+   "developer": "(주)한화",
+   "phone": "031-898-9447",
+   "homepage": null,
+   "models": [
+    {
+     "type": "066.8113",
+     "area": 66.8113,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "068.9883",
+     "area": 68.9883,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910311-2026910311",
+   "houseNo": "2026910311",
+   "pblancNo": "2026910311",
+   "name": "향남역 그로브 스위첸",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
+   "pblancDate": "2026-11-26",
+   "rceptStart": "2026-12-01",
+   "rceptEnd": "2026-12-01",
+   "winnerDate": "2026-12-04",
+   "contractStart": "2026-12-11",
+   "contractEnd": "2026-12-11",
+   "households": 2,
+   "developer": "대신자산신탁 주식회사",
+   "phone": "1844-1050",
+   "homepage": null,
+   "models": [
+    {
+     "type": "071.8178",
+     "area": 71.8178,
+     "households": 2,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940266-2026940266",
+   "houseNo": "2026940266",
+   "pblancNo": "2026940266",
+   "name": "금정역 개성로니엘(5차)",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 군포시 금정동 77-4번지 일원",
+   "pblancDate": "2026-11-30",
+   "rceptStart": "2026-12-02",
+   "rceptEnd": "2026-12-04",
+   "winnerDate": "2026-12-09",
+   "contractStart": "2026-12-16",
+   "contractEnd": "2026-12-16",
+   "households": 52,
+   "developer": "한국자산신탁(주)",
+   "phone": "1544-0337",
+   "homepage": null,
+   "models": [
+    {
+     "type": "072.2757",
+     "area": 72.2757,
+     "households": 25,
+     "priceMax": 71185
+    },
+    {
+     "type": "081.0413",
+     "area": 81.0413,
+     "households": 27,
+     "priceMax": 71185
+    }
+   ]
+  },
+  {
+   "id": "2026940267-2026940267",
+   "houseNo": "2026940267",
+   "pblancNo": "2026940267",
+   "name": "달서자이 제니크",
+   "kind": "임의공급",
+   "sido": "대구",
+   "address": "대구광역시 달서구 본리동 661-9번지 일원",
+   "pblancDate": "2026-11-30",
+   "rceptStart": "2026-12-02",
+   "rceptEnd": "2026-12-02",
+   "winnerDate": "2026-12-07",
+   "contractStart": "2026-12-08",
+   "contractEnd": "2026-12-08",
+   "households": 10,
+   "developer": "교보자산신탁(주)",
+   "phone": "1833-2330",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.8664B",
+     "area": 84.8664,
+     "households": 10,
+     "priceMax": 59730
+    }
+   ]
+  },
+  {
+   "id": "2026930047-2026930047",
+   "houseNo": "2026930047",
+   "pblancNo": "2026930047",
+   "name": "청량리 롯데캐슬 하이루체",
+   "kind": "불법행위 재공급",
+   "sido": "서울",
+   "address": "",
+   "pblancDate": "2026-11-26",
+   "rceptStart": "2026-12-02",
+   "rceptEnd": "2026-12-02",
+   "winnerDate": "2026-12-07",
+   "contractStart": "2026-12-10",
+   "contractEnd": "2026-12-10",
+   "households": 1,
+   "developer": "청량리제7구역주택재개발정비사업조합",
+   "phone": "02-3295-5769",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9314B",
+     "area": 59.9314,
+     "households": 82383,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026930049-2026930049",
+   "houseNo": "2026930049",
+   "pblancNo": "2026930049",
+   "name": "e편한세상 시흥장현 퍼스트베뉴",
+   "kind": "불법행위 재공급",
+   "sido": "경기",
+   "address": "",
+   "pblancDate": "2026-12-02",
+   "rceptStart": "2026-12-07",
+   "rceptEnd": "2026-12-07",
+   "winnerDate": "2026-12-10",
+   "contractStart": "2027-01-19",
+   "contractEnd": "2027-01-19",
+   "households": 1,
+   "developer": "시흥도시공사",
+   "phone": "031-341-5336",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9903C",
+     "area": 84.9903,
+     "households": 45700,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910312-2026910312",
+   "houseNo": "2026910312",
+   "pblancNo": "2026910312",
+   "name": "아크메르 동탄 95",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+   "pblancDate": "2026-12-02",
+   "rceptStart": "2026-12-07",
+   "rceptEnd": "2026-12-07",
+   "winnerDate": "2026-12-10",
+   "contractStart": "2026-12-12",
+   "contractEnd": "2026-12-12",
+   "households": 182,
+   "developer": "케이비부동산신탁(주)",
+   "phone": "1522-8111",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9970C",
+     "area": 84.997,
+     "households": 110,
+     "priceMax": null
+    },
+    {
+     "type": "084.9998F",
+     "area": 84.9998,
+     "households": 68,
+     "priceMax": null
+    },
+    {
+     "type": "184.9968B",
+     "area": 184.9968,
+     "households": 2,
+     "priceMax": null
+    },
+    {
+     "type": "188.9949A",
+     "area": 188.9949,
+     "households": 2,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910313-2026910313",
+   "houseNo": "2026910313",
+   "pblancNo": "2026910313",
+   "name": "아크메르 동탄 99",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+   "pblancDate": "2026-12-02",
+   "rceptStart": "2026-12-07",
+   "rceptEnd": "2026-12-07",
+   "winnerDate": "2026-12-10",
+   "contractStart": "2026-12-12",
+   "contractEnd": "2026-12-12",
+   "households": 371,
+   "developer": "케이비부동산신탁(주)",
+   "phone": "1522-8111",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9916A",
+     "area": 84.9916,
+     "households": 289,
+     "priceMax": null
+    },
+    {
+     "type": "099.9965A",
+     "area": 99.9965,
+     "households": 76,
+     "priceMax": null
+    },
+    {
+     "type": "148.9945E",
+     "area": 148.9945,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "158.9937D",
+     "area": 158.9937,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "162.9999C",
+     "area": 162.9999,
+     "households": 4,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910308-2026910308",
+   "houseNo": "2026910308",
+   "pblancNo": "2026910308",
+   "name": "화성 향남 롯데캐슬 시그니처",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+   "pblancDate": "2026-12-02",
+   "rceptStart": "2026-12-08",
+   "rceptEnd": "2026-12-08",
+   "winnerDate": "2026-12-11",
+   "contractStart": "2026-12-12",
+   "contractEnd": "2026-12-12",
+   "households": 37,
+   "developer": "신영부동산신탁 주식회사",
+   "phone": "1551-1542",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.4447D",
+     "area": 84.4447,
+     "households": 37,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910310-2026910310",
+   "houseNo": "2026910310",
+   "pblancNo": "2026910310",
+   "name": "계양신도시 카이브 유보라(AC3BL)",
+   "kind": "무순위",
+   "sido": "인천",
+   "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
+   "pblancDate": "2026-12-04",
+   "rceptStart": "2026-12-09",
+   "rceptEnd": "2026-12-09",
+   "winnerDate": "2026-12-14",
+   "contractStart": "2026-12-17",
+   "contractEnd": "2026-12-17",
+   "households": 190,
+   "developer": "(주)반도건설",
+   "phone": "1800-0320",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.3473A",
+     "area": 84.3473,
+     "households": 170,
+     "priceMax": null
+    },
+    {
+     "type": "084.9714E",
+     "area": 84.9714,
+     "households": 20,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910309-2026910309",
+   "houseNo": "2026910309",
+   "pblancNo": "2026910309",
+   "name": "계양신도시 카이브 유보라(AC4BL)",
+   "kind": "무순위",
+   "sido": "인천",
+   "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+   "pblancDate": "2026-12-04",
+   "rceptStart": "2026-12-09",
+   "rceptEnd": "2026-12-09",
+   "winnerDate": "2026-12-14",
+   "contractStart": "2026-12-17",
+   "contractEnd": "2026-12-17",
+   "households": 176,
+   "developer": "(주)반도건설",
+   "phone": "1800-0320",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.3473A",
+     "area": 84.3473,
+     "households": 157,
+     "priceMax": null
+    },
+    {
+     "type": "084.9714E",
+     "area": 84.9714,
+     "households": 19,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940271-2026940271",
+   "houseNo": "2026940271",
+   "pblancNo": "2026940271",
+   "name": "두정역 푸르지오 그랑피크",
+   "kind": "임의공급",
+   "sido": "충남",
+   "address": "충청남도 천안시 서북구 성정동 511번지 일원",
+   "pblancDate": "2026-12-04",
+   "rceptStart": "2026-12-11",
+   "rceptEnd": "2026-12-11",
+   "winnerDate": "2026-12-16",
+   "contractStart": "2026-12-18",
+   "contractEnd": "2026-12-18",
+   "households": 50,
+   "developer": "주식회사 케이티앤지",
+   "phone": "1600-7710",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9808A",
+     "area": 59.9808,
+     "households": 5,
+     "priceMax": 37600
+    },
+    {
+     "type": "059.9657B",
+     "area": 59.9657,
+     "households": 10,
+     "priceMax": 36500
+    },
+    {
+     "type": "074.9304",
+     "area": 74.9304,
+     "households": 5,
+     "priceMax": 44700
+    },
+    {
+     "type": "084.6795",
+     "area": 84.6795,
+     "households": 20,
+     "priceMax": 55300
+    },
+    {
+     "type": "101.9795",
+     "area": 101.9795,
+     "households": 5,
+     "priceMax": 60700
+    },
+    {
+     "type": "114.6527",
+     "area": 114.6527,
+     "households": 5,
+     "priceMax": 69000
+    }
+   ]
+  }
+ ]
+}
