@@ -1,0 +1,44 @@
+# 줍줍(무순위·잔여세대) 청약 공고 자동 갱신
+# 하루 세 번(한국시간 07:10, 12:10, 18:10) 청약홈 공개 화면에서 공고를 모아 data/lots.json 을 갱신해요.
+# 앱(웹 https://jupjup.pages.dev)은 이 파일의 raw 주소를 읽어요.
+name: 줍줍 공고 자동 갱신
+
+on:
+  schedule:
+    - cron: "10 22 * * *" # 07:10 KST
+    - cron: "10 3 * * *"  # 12:10 KST
+    - cron: "10 9 * * *"  # 18:10 KST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-lots
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 공고 수집
+        run: |
+          pip install --quiet requests
+          python scripts/build_lots.py data/lots.json
+      - name: 바뀐 내용이 있으면 저장
+        run: |
+          if git diff --quiet -- data/lots.json; then
+            echo "바뀐 내용이 없어요"
+            exit 0
+          fi
+          git config user.name "jupjup-bot"
+          git config user.email "jupjup-bot@users.noreply.github.com"
+          git add data/lots.json
+          git commit -m "줍줍 공고 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase --quiet || true
+          git push
