@@ -1,6 +1,6 @@
 # 줍줍(무순위·잔여세대) 청약 공고 자동 갱신
 # 하루 세 번(한국시간 07:10, 12:10, 18:10) 청약홈 공개 화면에서 공고를 모아 data/lots.json 을 갱신해요.
-# 앱(웹 https://jupjup.pages.dev)은 이 파일의 raw 주소를 읽어요.
+# 앱(웹 https://jupjup-today.pages.dev)은 이 파일의 raw 주소를 읽어요.
 name: 줍줍 공고 자동 갱신
 
 on:
