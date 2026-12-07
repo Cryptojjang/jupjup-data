@@ -1,40 +1,7 @@
 {
- "updatedAt": "2026-12-07 22:06",
+ "updatedAt": "2026-12-08 07:46",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940249-2026940249",
-   "houseNo": "2026940249",
-   "pblancNo": "2026940249",
-   "name": "야목역 서희스타힐스 그랜드힐(조합원 취소분)(2차)",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 화성특례시 효행구 비봉면 구포리 614-18번지 일원",
-   "pblancDate": "2026-11-13",
-   "rceptStart": "2026-11-17",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-26",
-   "contractStart": "2026-11-27",
-   "contractEnd": "2026-11-27",
-   "households": 13,
-   "developer": "비봉지역주택조합",
-   "phone": "1551-2148",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9501A",
-     "area": 84.9501,
-     "households": 7,
-     "priceMax": 57600
-    },
-    {
-     "type": "084.9553B",
-     "area": 84.9553,
-     "households": 6,
-     "priceMax": 56600
-    }
-   ]
-  },
   {
    "id": "2026940260-2026940260",
    "houseNo": "2026940260",
@@ -65,189 +32,6 @@
      "area": 84.08,
      "households": 1,
      "priceMax": 205900
-    }
-   ]
-  },
-  {
-   "id": "2026940261-2026940261",
-   "houseNo": "2026940261",
-   "pblancNo": "2026940261",
-   "name": "e편한세상 헤이리",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 파주시 탄현면 헤이리로 372",
-   "pblancDate": "2026-11-19",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-27",
-   "contractStart": "2026-12-05",
-   "contractEnd": "2026-12-05",
-   "households": 15,
-   "developer": "신한자산신탁(주)",
-   "phone": "031-941-7740",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9820A",
-     "area": 84.982,
-     "households": 3,
-     "priceMax": 43600
-    },
-    {
-     "type": "084.9563B",
-     "area": 84.9563,
-     "households": 12,
-     "priceMax": 43100
-    }
-   ]
-  },
-  {
-   "id": "2026910292-2026910292",
-   "houseNo": "2026910292",
-   "pblancNo": "2026910292",
-   "name": "검암역 푸르지오 프라베뉴 (B-1BL) 공공분양주택",
-   "kind": "무순위",
-   "sido": "인천",
-   "address": "인천광역시 서해구 인천검암역세권 공공주택지구 내 B-1BL",
-   "pblancDate": "2026-11-18",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-30",
-   "contractStart": "2026-12-04",
-   "contractEnd": "2026-12-04",
-   "households": 9,
-   "developer": "인천도시공사,(주)대우건설,동부건설(주),(주)비에스한양,경화건설(주),브니엘네이처(주)",
-   "phone": "1800-0441",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.4783B",
-     "area": 84.4783,
-     "households": 7,
-     "priceMax": null
-    },
-    {
-     "type": "084.9219C",
-     "area": 84.9219,
-     "households": 2,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026940255-2026940255",
-   "houseNo": "2026940255",
-   "pblancNo": "2026940255",
-   "name": "광명 시티프라디움 에듀하임",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
-   "pblancDate": "2026-11-18",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-26",
-   "contractStart": "2026-11-28",
-   "contractEnd": "2026-11-28",
-   "households": 30,
-   "developer": "(주)시티글로벌",
-   "phone": "1899-6851",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.8481A",
-     "area": 84.8481,
-     "households": 6,
-     "priceMax": 117500
-    },
-    {
-     "type": "084.9558C",
-     "area": 84.9558,
-     "households": 13,
-     "priceMax": 118000
-    },
-    {
-     "type": "084.9149E",
-     "area": 84.9149,
-     "households": 11,
-     "priceMax": 118000
-    }
-   ]
-  },
-  {
-   "id": "2026930046-2026930046",
-   "houseNo": "2026930046",
-   "pblancNo": "2026930046",
-   "name": "광주 송정 중흥S-클래스 파크뷰",
-   "kind": "불법행위 재공급",
-   "sido": "경기",
-   "address": "",
-   "pblancDate": "2026-11-18",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-26",
-   "contractStart": "2026-12-03",
-   "contractEnd": "2026-12-03",
-   "households": 2,
-   "developer": "송정파크 주식회사",
-   "phone": "031-216-3840",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.8670A",
-     "area": 59.867,
-     "households": 41668,
-     "priceMax": null
-    },
-    {
-     "type": "059.7670C",
-     "area": 59.767,
-     "households": 40968,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910295-2026910295",
-   "houseNo": "2026910295",
-   "pblancNo": "2026910295",
-   "name": "연제갤러리자이",
-   "kind": "무순위",
-   "sido": "부산",
-   "address": "부산광역시 연제구 연산동 1123-1번지",
-   "pblancDate": "2026-11-18",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-26",
-   "contractStart": "2026-12-03",
-   "contractEnd": "2026-12-03",
-   "households": 315,
-   "developer": "지에스건설(주)",
-   "phone": "1833-5755",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9587A",
-     "area": 84.9587,
-     "households": 53,
-     "priceMax": null
-    },
-    {
-     "type": "084.9052B",
-     "area": 84.9052,
-     "households": 81,
-     "priceMax": null
-    },
-    {
-     "type": "084.8780C",
-     "area": 84.878,
-     "households": 26,
-     "priceMax": null
-    },
-    {
-     "type": "084.7933D",
-     "area": 84.7933,
-     "households": 155,
-     "priceMax": null
     }
    ]
   },
@@ -286,57 +70,6 @@
      "type": "084.9600D",
      "area": 84.96,
      "households": 185607,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910296-2026910296",
-   "houseNo": "2026910296",
-   "pblancNo": "2026910296",
-   "name": "힐스테이트 거제시그니처(1회차)",
-   "kind": "무순위",
-   "sido": "경남",
-   "address": "경상남도 거제시 옥포동 1670번지 일원",
-   "pblancDate": "2026-11-16",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-23",
-   "winnerDate": "2026-11-26",
-   "contractStart": "2026-12-02",
-   "contractEnd": "2026-12-02",
-   "households": 129,
-   "developer": "(주)옥포드림파크피에프브이",
-   "phone": "1811-1100",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9469B",
-     "area": 84.9469,
-     "households": 97,
-     "priceMax": null
-    },
-    {
-     "type": "112.9922A",
-     "area": 112.9922,
-     "households": 17,
-     "priceMax": null
-    },
-    {
-     "type": "132.9820A",
-     "area": 132.982,
-     "households": 13,
-     "priceMax": null
-    },
-    {
-     "type": "138.9652P",
-     "area": 138.9652,
-     "households": 1,
-     "priceMax": null
-    },
-    {
-     "type": "165.9676P",
-     "area": 165.9676,
-     "households": 1,
      "priceMax": null
     }
    ]
@@ -1355,6 +1088,84 @@
      "area": 114.6527,
      "households": 5,
      "priceMax": 69000
+    }
+   ]
+  },
+  {
+   "id": "2026910321-2026910321",
+   "houseNo": "2026910321",
+   "pblancNo": "2026910321",
+   "name": "청라 아크원 푸르지오",
+   "kind": "무순위",
+   "sido": "인천",
+   "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+   "pblancDate": "2026-12-08",
+   "rceptStart": "2026-12-14",
+   "rceptEnd": "2026-12-14",
+   "winnerDate": "2026-12-17",
+   "contractStart": "2026-12-23",
+   "contractEnd": "2026-12-23",
+   "households": 324,
+   "developer": "(주)청라스마트시티",
+   "phone": "1551-6881",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9443A",
+     "area": 84.9443,
+     "households": 102,
+     "priceMax": null
+    },
+    {
+     "type": "084.9210B",
+     "area": 84.921,
+     "households": 33,
+     "priceMax": null
+    },
+    {
+     "type": "084.8592C",
+     "area": 84.8592,
+     "households": 59,
+     "priceMax": null
+    },
+    {
+     "type": "084.9540D",
+     "area": 84.954,
+     "households": 77,
+     "priceMax": null
+    },
+    {
+     "type": "103.8518A",
+     "area": 103.8518,
+     "households": 53,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910320-2026910320",
+   "houseNo": "2026910320",
+   "pblancNo": "2026910320",
+   "name": "평택 고덕 우미 린 더 프리미어",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+   "pblancDate": "2026-12-08",
+   "rceptStart": "2026-12-14",
+   "rceptEnd": "2026-12-14",
+   "winnerDate": "2026-12-17",
+   "contractStart": "2026-12-22",
+   "contractEnd": "2026-12-22",
+   "households": 5,
+   "developer": "우미건설(주),지에스건설(주),이에스아이주식회사",
+   "phone": "031-666-1003",
+   "homepage": null,
+   "models": [
+    {
+     "type": "111.5911A",
+     "area": 111.5911,
+     "households": 5,
+     "priceMax": null
     }
    ]
   }
