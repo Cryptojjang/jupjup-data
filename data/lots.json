@@ -1,79 +1,7 @@
 {
- "updatedAt": "2026-12-08 23:13",
+ "updatedAt": "2026-12-09 06:18",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940260-2026940260",
-   "houseNo": "2026940260",
-   "pblancNo": "2026940260",
-   "name": "더샵 분당센트로(7차)",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 성남시 분당구 미금로 66",
-   "pblancDate": "2026-11-17",
-   "rceptStart": "2026-11-20",
-   "rceptEnd": "2026-11-24",
-   "winnerDate": "2026-11-27",
-   "contractStart": "2026-11-28",
-   "contractEnd": "2026-11-28",
-   "households": 6,
-   "developer": "무지개마을4단지리모델링주택조합",
-   "phone": "1833-5255",
-   "homepage": null,
-   "models": [
-    {
-     "type": "078.4400N",
-     "area": 78.44,
-     "households": 5,
-     "priceMax": 196300
-    },
-    {
-     "type": "084.0800N",
-     "area": 84.08,
-     "households": 1,
-     "priceMax": 205900
-    }
-   ]
-  },
-  {
-   "id": "2026930045-2026930045",
-   "houseNo": "2026930045",
-   "pblancNo": "2026930045",
-   "name": "잠실 래미안아이파크",
-   "kind": "불법행위 재공급",
-   "sido": "서울",
-   "address": "",
-   "pblancDate": "2026-11-17",
-   "rceptStart": "2026-11-23",
-   "rceptEnd": "2026-11-24",
-   "winnerDate": "2026-11-27",
-   "contractStart": "2026-12-04",
-   "contractEnd": "2026-12-04",
-   "households": 3,
-   "developer": "잠실진주아파트주택재건축정비사업조합",
-   "phone": "02-6416-7795",
-   "homepage": null,
-   "models": [
-    {
-     "type": "043.7300",
-     "area": 43.73,
-     "households": 110548,
-     "priceMax": null
-    },
-    {
-     "type": "059.4700A",
-     "area": 59.47,
-     "households": 157939,
-     "priceMax": null
-    },
-    {
-     "type": "084.9600D",
-     "area": 84.96,
-     "households": 185607,
-     "priceMax": null
-    }
-   ]
-  },
   {
    "id": "2026940257-2026940257",
    "houseNo": "2026940257",
@@ -110,114 +38,6 @@
      "area": 80.15,
      "households": 1,
      "priceMax": 139500
-    }
-   ]
-  },
-  {
-   "id": "2026910300-2026910300",
-   "houseNo": "2026910300",
-   "pblancNo": "2026910300",
-   "name": "산곡역자이힐스테이트앤하늘채",
-   "kind": "무순위",
-   "sido": "인천",
-   "address": "인천광역시 부평구 산곡동 10번지 일원(산곡6 주택재개발정비사업)",
-   "pblancDate": "2026-11-19",
-   "rceptStart": "2026-11-24",
-   "rceptEnd": "2026-11-24",
-   "winnerDate": "2026-11-27",
-   "contractStart": "2026-12-01",
-   "contractEnd": "2026-12-01",
-   "households": 550,
-   "developer": "산곡6주택재개발정비사업조합",
-   "phone": "1833-2563",
-   "homepage": null,
-   "models": [
-    {
-     "type": "050.2600A",
-     "area": 50.26,
-     "households": 92,
-     "priceMax": null
-    },
-    {
-     "type": "050.2600B",
-     "area": 50.26,
-     "households": 28,
-     "priceMax": null
-    },
-    {
-     "type": "059.9900B",
-     "area": 59.99,
-     "households": 230,
-     "priceMax": null
-    },
-    {
-     "type": "075.5600A",
-     "area": 75.56,
-     "households": 96,
-     "priceMax": null
-    },
-    {
-     "type": "075.6200B",
-     "area": 75.62,
-     "households": 47,
-     "priceMax": null
-    },
-    {
-     "type": "084.9200A",
-     "area": 84.92,
-     "households": 16,
-     "priceMax": null
-    },
-    {
-     "type": "084.9800B",
-     "area": 84.98,
-     "households": 41,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026940264-2026940264",
-   "houseNo": "2026940264",
-   "pblancNo": "2026940264",
-   "name": "용인 고림 동문 디 이스트",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 용인시 처인구 고림동 620번지 일원",
-   "pblancDate": "2026-11-20",
-   "rceptStart": "2026-11-24",
-   "rceptEnd": "2026-11-24",
-   "winnerDate": "2026-11-27",
-   "contractStart": "2026-11-30",
-   "contractEnd": "2026-11-30",
-   "households": 23,
-   "developer": "신영부동산신탁 주식회사",
-   "phone": "031-276-0525",
-   "homepage": null,
-   "models": [
-    {
-     "type": "075.7753A",
-     "area": 75.7753,
-     "households": 9,
-     "priceMax": 67770
-    },
-    {
-     "type": "075.7218B",
-     "area": 75.7218,
-     "households": 4,
-     "priceMax": 66930
-    },
-    {
-     "type": "084.7910A",
-     "area": 84.791,
-     "households": 6,
-     "priceMax": 71570
-    },
-    {
-     "type": "084.7677B",
-     "area": 84.7677,
-     "households": 4,
-     "priceMax": 70570
     }
    ]
   },
@@ -269,33 +89,6 @@
      "area": 101.9699,
      "households": 1,
      "priceMax": 48200
-    }
-   ]
-  },
-  {
-   "id": "2026910307-2026910307",
-   "houseNo": "2026910307",
-   "pblancNo": "2026910307",
-   "name": "인천 검단신도시 AB13블록 호반써밋Ⅲ",
-   "kind": "무순위",
-   "sido": "인천",
-   "address": "인천 검단신도시 AB13블록 호반써밋 아라 (인천광역시 검단구 이음4로 101)",
-   "pblancDate": "2026-11-19",
-   "rceptStart": "2026-11-24",
-   "rceptEnd": "2026-11-24",
-   "winnerDate": "2026-11-27",
-   "contractStart": "2026-12-07",
-   "contractEnd": "2026-12-07",
-   "households": 1,
-   "developer": "티에스리빙 주식회사",
-   "phone": "1670-1331",
-   "homepage": null,
-   "models": [
-    {
-     "type": "097.9655P",
-     "area": 97.9655,
-     "households": 1,
-     "priceMax": null
     }
    ]
   },
@@ -1088,6 +881,78 @@
      "area": 114.6527,
      "households": 5,
      "priceMax": 69000
+    }
+   ]
+  },
+  {
+   "id": "2026940269-2026940269",
+   "houseNo": "2026940269",
+   "pblancNo": "2026940269",
+   "name": "풍무역세권 수자인 그라센트 2차(6차)",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
+   "pblancDate": "2026-12-09",
+   "rceptStart": "2026-12-11",
+   "rceptEnd": "2026-12-15",
+   "winnerDate": "2026-12-18",
+   "contractStart": "2026-12-19",
+   "contractEnd": "2026-12-19",
+   "households": 6,
+   "developer": "주식회사 비에스한양, 주식회사 비에스산업",
+   "phone": "1551-1710",
+   "homepage": null,
+   "models": [
+    {
+     "type": "105.2083",
+     "area": 105.2083,
+     "households": 6,
+     "priceMax": 82530
+    }
+   ]
+  },
+  {
+   "id": "2026910315-2026910315",
+   "houseNo": "2026910315",
+   "pblancNo": "2026910315",
+   "name": "중앙하이츠 구성 플랫폼시티",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+   "pblancDate": "2026-12-09",
+   "rceptStart": "2026-12-14",
+   "rceptEnd": "2026-12-14",
+   "winnerDate": "2026-12-17",
+   "contractStart": "2026-12-22",
+   "contractEnd": "2026-12-22",
+   "households": 21,
+   "developer": "마북동298의1번지일원가로주택정비사업조합",
+   "phone": "1899-1008",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9670A",
+     "area": 59.967,
+     "households": 1,
+     "priceMax": null
+    },
+    {
+     "type": "074.9857",
+     "area": 74.9857,
+     "households": 6,
+     "priceMax": null
+    },
+    {
+     "type": "079.9780",
+     "area": 79.978,
+     "households": 9,
+     "priceMax": null
+    },
+    {
+     "type": "084.9932",
+     "area": 84.9932,
+     "households": 5,
+     "priceMax": null
     }
    ]
   },
