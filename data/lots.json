@@ -1,97 +1,7 @@
 {
- "updatedAt": "2026-12-09 15:38",
+ "updatedAt": "2026-12-10 01:26",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940257-2026940257",
-   "houseNo": "2026940257",
-   "pblancNo": "2026940257",
-   "name": "강동한강 디에트르",
-   "kind": "임의공급",
-   "sido": "서울",
-   "address": "서울특별시 강동구 암사동 447-8번지",
-   "pblancDate": "2026-11-19",
-   "rceptStart": "2026-11-24",
-   "rceptEnd": "2026-11-25",
-   "winnerDate": "2026-11-30",
-   "contractStart": "2026-12-01",
-   "contractEnd": "2026-12-02",
-   "households": 13,
-   "developer": "대명아파트가로주택정비사업조합",
-   "phone": "02-427-1192",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.5900B",
-     "area": 59.59,
-     "households": 10,
-     "priceMax": 113500
-    },
-    {
-     "type": "079.7500A",
-     "area": 79.75,
-     "households": 2,
-     "priceMax": 141500
-    },
-    {
-     "type": "080.1500A",
-     "area": 80.15,
-     "households": 1,
-     "priceMax": 139500
-    }
-   ]
-  },
-  {
-   "id": "2026940259-2026940259",
-   "houseNo": "2026940259",
-   "pblancNo": "2026940259",
-   "name": "음성자이 센트럴시티",
-   "kind": "임의공급",
-   "sido": "충북",
-   "address": "충청북도 음성군 금왕읍 무극로 243-15 (음성자이센트럴시티)",
-   "pblancDate": "2026-11-20",
-   "rceptStart": "2026-11-24",
-   "rceptEnd": "2026-11-25",
-   "winnerDate": "2026-11-30",
-   "contractStart": "2026-12-07",
-   "contractEnd": "2026-12-07",
-   "households": 30,
-   "developer": "주식회사 하나자산신탁",
-   "phone": "1544-9548",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9844A",
-     "area": 84.9844,
-     "households": 9,
-     "priceMax": 39500
-    },
-    {
-     "type": "084.9829B",
-     "area": 84.9829,
-     "households": 15,
-     "priceMax": 38700
-    },
-    {
-     "type": "084.9959C",
-     "area": 84.9959,
-     "households": 1,
-     "priceMax": 37900
-    },
-    {
-     "type": "101.9684A",
-     "area": 101.9684,
-     "households": 4,
-     "priceMax": 46700
-    },
-    {
-     "type": "101.9699B",
-     "area": 101.9699,
-     "households": 1,
-     "priceMax": 48200
-    }
-   ]
-  },
   {
    "id": "2026940258-2026940258",
    "houseNo": "2026940258",
@@ -128,84 +38,6 @@
      "area": 68.18,
      "households": 3,
      "priceMax": 52700
-    }
-   ]
-  },
-  {
-   "id": "2026910306-2026910306",
-   "houseNo": "2026910306",
-   "pblancNo": "2026910306",
-   "name": "광안센텀 비스타동원(조합원 취소분)",
-   "kind": "무순위",
-   "sido": "부산",
-   "address": "부산광역시 수영구 광안동 971",
-   "pblancDate": "2026-11-20",
-   "rceptStart": "2026-11-25",
-   "rceptEnd": "2026-11-25",
-   "winnerDate": "2026-11-30",
-   "contractStart": "2026-12-04",
-   "contractEnd": "2026-12-04",
-   "households": 39,
-   "developer": "광안지역주택조합",
-   "phone": "051-741-3300",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.9823",
-     "area": 59.9823,
-     "households": 13,
-     "priceMax": null
-    },
-    {
-     "type": "059.9782C",
-     "area": 59.9782,
-     "households": 5,
-     "priceMax": null
-    },
-    {
-     "type": "084.9620A",
-     "area": 84.962,
-     "households": 17,
-     "priceMax": null
-    },
-    {
-     "type": "084.9413B",
-     "area": 84.9413,
-     "households": 4,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910298-2026910298",
-   "houseNo": "2026910298",
-   "pblancNo": "2026910298",
-   "name": "한양립스 에듀포레(조합원 취소분)",
-   "kind": "무순위",
-   "sido": "광주",
-   "address": "전남광주통합특별시 광산구 하산동 269번지 일원",
-   "pblancDate": "2026-11-20",
-   "rceptStart": "2026-11-25",
-   "rceptEnd": "2026-11-25",
-   "winnerDate": "2026-11-30",
-   "contractStart": "2026-12-02",
-   "contractEnd": "2026-12-02",
-   "households": 4,
-   "developer": "송정리버파크지역주택조합",
-   "phone": "062-946-5552",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9680A",
-     "area": 84.968,
-     "households": 3,
-     "priceMax": null
-    },
-    {
-     "type": "089.5130A",
-     "area": 89.513,
-     "households": 1,
-     "priceMax": null
     }
    ]
   },
@@ -912,6 +744,99 @@
    ]
   },
   {
+   "id": "2026940273-2026940273",
+   "houseNo": "2026940273",
+   "pblancNo": "2026940273",
+   "name": "서울대벤처타운역 푸르지오",
+   "kind": "임의공급",
+   "sido": "서울",
+   "address": "서울특별시 관악구 신림동 316-62번지 일대",
+   "pblancDate": "2026-12-10",
+   "rceptStart": "2026-12-14",
+   "rceptEnd": "2026-12-14",
+   "winnerDate": "2026-12-17",
+   "contractStart": "2027-01-28",
+   "contractEnd": "2027-01-28",
+   "households": 1,
+   "developer": "신림3재정비촉진구역주택재개발정비사업조합",
+   "phone": "02-873-8242",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9843A",
+     "area": 84.9843,
+     "households": 1,
+     "priceMax": 93796
+    }
+   ]
+  },
+  {
+   "id": "2026940270-2026940270",
+   "houseNo": "2026940270",
+   "pblancNo": "2026940270",
+   "name": "세종 5-1 양우내안애 아스펜(6차)",
+   "kind": "임의공급",
+   "sido": "세종",
+   "address": "세종특별자치시 합강동 22-28번지 일대 (행정중심복합도시 5-1생활권 L12블록)",
+   "pblancDate": "2026-12-10",
+   "rceptStart": "2026-12-14",
+   "rceptEnd": "2026-12-14",
+   "winnerDate": "2026-12-17",
+   "contractStart": "2026-12-18",
+   "contractEnd": "2026-12-18",
+   "households": 8,
+   "developer": "(주)무궁화신탁",
+   "phone": "1551-3001",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.0000A",
+     "area": 84.0,
+     "households": 6,
+     "priceMax": 56600
+    },
+    {
+     "type": "084.0000B",
+     "area": 84.0,
+     "households": 2,
+     "priceMax": 56200
+    }
+   ]
+  },
+  {
+   "id": "2026940272-2026940272",
+   "houseNo": "2026940272",
+   "pblancNo": "2026940272",
+   "name": "숭의역 라온프라이빗 스카이브(2차)",
+   "kind": "임의공급",
+   "sido": "인천",
+   "address": "인천광역시 제물포구 신흥동3가 7-79번지 일원",
+   "pblancDate": "2026-12-10",
+   "rceptStart": "2026-12-14",
+   "rceptEnd": "2026-12-14",
+   "winnerDate": "2026-12-17",
+   "contractStart": "2026-12-18",
+   "contractEnd": "2026-12-20",
+   "households": 5,
+   "developer": "인천 신흥동3가 지역주택조합",
+   "phone": "1577-0021",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.1491A",
+     "area": 59.1491,
+     "households": 3,
+     "priceMax": 43190
+    },
+    {
+     "type": "059.2569B",
+     "area": 59.2569,
+     "households": 2,
+     "priceMax": 43070
+    }
+   ]
+  },
+  {
    "id": "2026910315-2026910315",
    "houseNo": "2026910315",
    "pblancNo": "2026910315",
@@ -1030,6 +955,105 @@
      "type": "111.5911A",
      "area": 111.5911,
      "households": 5,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910319-2026910319",
+   "houseNo": "2026910319",
+   "pblancNo": "2026910319",
+   "name": "남춘천 센트레빌",
+   "kind": "무순위",
+   "sido": "강원",
+   "address": "강원특별자치도 춘천시 효자동 681-12 일원",
+   "pblancDate": "2026-12-10",
+   "rceptStart": "2026-12-15",
+   "rceptEnd": "2026-12-15",
+   "winnerDate": "2026-12-18",
+   "contractStart": "2026-12-24",
+   "contractEnd": "2026-12-24",
+   "households": 119,
+   "developer": "(주)케이티에스테이트",
+   "phone": "033-253-3000",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9960A",
+     "area": 59.996,
+     "households": 27,
+     "priceMax": null
+    },
+    {
+     "type": "084.9888A",
+     "area": 84.9888,
+     "households": 64,
+     "priceMax": null
+    },
+    {
+     "type": "084.9928E",
+     "area": 84.9928,
+     "households": 28,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910316-2026910316",
+   "houseNo": "2026910316",
+   "pblancNo": "2026910316",
+   "name": "연산 센텀 월드메르디앙",
+   "kind": "무순위",
+   "sido": "부산",
+   "address": "부산광역시 연제구 연산동 418-8(외1필지)",
+   "pblancDate": "2026-12-10",
+   "rceptStart": "2026-12-15",
+   "rceptEnd": "2026-12-15",
+   "winnerDate": "2026-12-18",
+   "contractStart": "2026-12-22",
+   "contractEnd": "2026-12-22",
+   "households": 10,
+   "developer": "연산동태광맨션가로주택정비사업조합",
+   "phone": "051-758-0900",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.6263",
+     "area": 59.6263,
+     "households": 10,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910314-2026910314",
+   "houseNo": "2026910314",
+   "pblancNo": "2026910314",
+   "name": "천왕역 모아엘가 트레뷰(12차)",
+   "kind": "무순위",
+   "sido": "서울",
+   "address": "서울특별시 구로구 오리로 1165",
+   "pblancDate": "2026-12-10",
+   "rceptStart": "2026-12-15",
+   "rceptEnd": "2026-12-15",
+   "winnerDate": "2026-12-18",
+   "contractStart": "2026-12-21",
+   "contractEnd": "2026-12-21",
+   "households": 18,
+   "developer": "주식회사 이레에이치앤씨",
+   "phone": "02-6951-1232",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.5396A",
+     "area": 84.5396,
+     "households": 12,
+     "priceMax": null
+    },
+    {
+     "type": "084.8949B",
+     "area": 84.8949,
+     "households": 6,
      "priceMax": null
     }
    ]
