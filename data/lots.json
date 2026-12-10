@@ -1,46 +1,7 @@
 {
- "updatedAt": "2026-12-10 19:19",
+ "updatedAt": "2026-12-11 02:58",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940258-2026940258",
-   "houseNo": "2026940258",
-   "pblancNo": "2026940258",
-   "name": "중앙하이츠 원종역(4차)",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 부천시 오정구 원종동 276-2",
-   "pblancDate": "2026-11-20",
-   "rceptStart": "2026-11-24",
-   "rceptEnd": "2026-11-26",
-   "winnerDate": "2026-12-01",
-   "contractStart": "2026-12-08",
-   "contractEnd": "2026-12-08",
-   "households": 10,
-   "developer": "원종동성락아파트 가로주택정비사업조합",
-   "phone": "032-678-2399",
-   "homepage": null,
-   "models": [
-    {
-     "type": "060.2700E",
-     "area": 60.27,
-     "households": 2,
-     "priceMax": 46200
-    },
-    {
-     "type": "063.7900H",
-     "area": 63.79,
-     "households": 5,
-     "priceMax": 51340
-    },
-    {
-     "type": "068.1800F",
-     "area": 68.18,
-     "households": 3,
-     "priceMax": 52700
-    }
-   ]
-  },
   {
    "id": "2026910304-2026910304",
    "houseNo": "2026910304",
@@ -1054,6 +1015,33 @@
      "type": "084.8949B",
      "area": 84.8949,
      "households": 6,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910317-2026910317",
+   "houseNo": "2026910317",
+   "pblancNo": "2026910317",
+   "name": "형곡 센트럴 아테라",
+   "kind": "무순위",
+   "sido": "경북",
+   "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+   "pblancDate": "2026-12-11",
+   "rceptStart": "2026-12-16",
+   "rceptEnd": "2026-12-16",
+   "winnerDate": "2026-12-21",
+   "contractStart": "2026-12-29",
+   "contractEnd": "2026-12-29",
+   "households": 72,
+   "developer": "형곡3주공재건축정비사업조합",
+   "phone": "1551-3315",
+   "homepage": null,
+   "models": [
+    {
+     "type": "059.9883A",
+     "area": 59.9883,
+     "households": 72,
      "priceMax": null
     }
    ]
