@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17 18:38",
+ "updatedAt": "2026-12-18 00:46",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
   {
@@ -699,6 +699,45 @@
     {
      "type": "084.9557B",
      "area": 84.9557,
+     "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910323-2026910323",
+   "houseNo": "2026910323",
+   "pblancNo": "2026910323",
+   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
+   "pblancDate": "2026-12-18",
+   "rceptStart": "2026-12-23",
+   "rceptEnd": "2026-12-23",
+   "winnerDate": "2026-12-29",
+   "contractStart": "2027-01-11",
+   "contractEnd": "2027-01-12",
+   "households": 7,
+   "developer": "(주)금강주택",
+   "phone": "02-3468-7746",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.7576A",
+     "area": 84.7576,
+     "households": 2,
+     "priceMax": null
+    },
+    {
+     "type": "084.9856B",
+     "area": 84.9856,
+     "households": 4,
+     "priceMax": null
+    },
+    {
+     "type": "100.8334A",
+     "area": 100.8334,
      "households": 1,
      "priceMax": null
     }
