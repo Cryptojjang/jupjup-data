@@ -1,40 +1,7 @@
 {
- "updatedAt": "2026-12-18 18:26",
+ "updatedAt": "2026-12-19 00:43",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940266-2026940266",
-   "houseNo": "2026940266",
-   "pblancNo": "2026940266",
-   "name": "금정역 개성로니엘(5차)",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 군포시 금정동 77-4번지 일원",
-   "pblancDate": "2026-11-30",
-   "rceptStart": "2026-12-02",
-   "rceptEnd": "2026-12-04",
-   "winnerDate": "2026-12-09",
-   "contractStart": "2026-12-16",
-   "contractEnd": "2026-12-16",
-   "households": 52,
-   "developer": "한국자산신탁(주)",
-   "phone": "1544-0337",
-   "homepage": null,
-   "models": [
-    {
-     "type": "072.2757",
-     "area": 72.2757,
-     "households": 25,
-     "priceMax": 71185
-    },
-    {
-     "type": "081.0413",
-     "area": 81.0413,
-     "households": 27,
-     "priceMax": 71185
-    }
-   ]
-  },
   {
    "id": "2026930049-2026930049",
    "houseNo": "2026930049",
