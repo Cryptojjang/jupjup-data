@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 18:14",
+ "updatedAt": "2026-12-21 00:13",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
   {
@@ -668,6 +668,45 @@
      "area": 84.9557,
      "households": 1,
      "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026940275-2026940275",
+   "houseNo": "2026940275",
+   "pblancNo": "2026940275",
+   "name": "고촌센트럴자이(15차)",
+   "kind": "임의공급",
+   "sido": "경기",
+   "address": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
+   "pblancDate": "2026-12-21",
+   "rceptStart": "2026-12-23",
+   "rceptEnd": "2026-12-23",
+   "winnerDate": "2026-12-29",
+   "contractStart": "2026-12-31",
+   "contractEnd": "2026-12-31",
+   "households": 9,
+   "developer": "(주)일레븐건설",
+   "phone": "1644-3318",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9109A",
+     "area": 84.9109,
+     "households": 4,
+     "priceMax": 75840
+    },
+    {
+     "type": "084.3506B",
+     "area": 84.3506,
+     "households": 3,
+     "priceMax": 74520
+    },
+    {
+     "type": "105.9852",
+     "area": 105.9852,
+     "households": 2,
+     "priceMax": 93780
     }
    ]
   },
