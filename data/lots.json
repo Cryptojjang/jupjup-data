@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21 10:08",
+ "updatedAt": "2026-12-21 19:24",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
   {
@@ -745,6 +745,33 @@
      "type": "100.8334A",
      "area": 100.8334,
      "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910326-2026910326",
+   "houseNo": "2026910326",
+   "pblancNo": "2026910326",
+   "name": "아르뮤제자이",
+   "kind": "무순위",
+   "sido": "경기",
+   "address": "경기도 안산시 상록구 성포동 586번지 일원",
+   "pblancDate": "2026-12-21",
+   "rceptStart": "2026-12-28",
+   "rceptEnd": "2026-12-28",
+   "winnerDate": "2027-01-04",
+   "contractStart": "2027-01-05",
+   "contractEnd": "2027-01-05",
+   "households": 156,
+   "developer": "우리자산신탁 주식회사",
+   "phone": "1833-3367",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.8861A",
+     "area": 84.8861,
+     "households": 156,
      "priceMax": null
     }
    ]
