@@ -1,130 +1,7 @@
 {
- "updatedAt": "2026-12-21 19:24",
+ "updatedAt": "2026-12-22 03:53",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026930049-2026930049",
-   "houseNo": "2026930049",
-   "pblancNo": "2026930049",
-   "name": "e편한세상 시흥장현 퍼스트베뉴",
-   "kind": "불법행위 재공급",
-   "sido": "경기",
-   "address": "",
-   "pblancDate": "2026-12-02",
-   "rceptStart": "2026-12-07",
-   "rceptEnd": "2026-12-07",
-   "winnerDate": "2026-12-10",
-   "contractStart": "2027-01-19",
-   "contractEnd": "2027-01-19",
-   "households": 1,
-   "developer": "시흥도시공사",
-   "phone": "031-341-5336",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9903C",
-     "area": 84.9903,
-     "households": 45700,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910312-2026910312",
-   "houseNo": "2026910312",
-   "pblancNo": "2026910312",
-   "name": "아크메르 동탄 95",
-   "kind": "무순위",
-   "sido": "경기",
-   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-   "pblancDate": "2026-12-02",
-   "rceptStart": "2026-12-07",
-   "rceptEnd": "2026-12-07",
-   "winnerDate": "2026-12-10",
-   "contractStart": "2026-12-12",
-   "contractEnd": "2026-12-12",
-   "households": 182,
-   "developer": "케이비부동산신탁(주)",
-   "phone": "1522-8111",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9970C",
-     "area": 84.997,
-     "households": 110,
-     "priceMax": null
-    },
-    {
-     "type": "084.9998F",
-     "area": 84.9998,
-     "households": 68,
-     "priceMax": null
-    },
-    {
-     "type": "184.9968B",
-     "area": 184.9968,
-     "households": 2,
-     "priceMax": null
-    },
-    {
-     "type": "188.9949A",
-     "area": 188.9949,
-     "households": 2,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910313-2026910313",
-   "houseNo": "2026910313",
-   "pblancNo": "2026910313",
-   "name": "아크메르 동탄 99",
-   "kind": "무순위",
-   "sido": "경기",
-   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-   "pblancDate": "2026-12-02",
-   "rceptStart": "2026-12-07",
-   "rceptEnd": "2026-12-07",
-   "winnerDate": "2026-12-10",
-   "contractStart": "2026-12-12",
-   "contractEnd": "2026-12-12",
-   "households": 371,
-   "developer": "케이비부동산신탁(주)",
-   "phone": "1522-8111",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.9916A",
-     "area": 84.9916,
-     "households": 289,
-     "priceMax": null
-    },
-    {
-     "type": "099.9965A",
-     "area": 99.9965,
-     "households": 76,
-     "priceMax": null
-    },
-    {
-     "type": "148.9945E",
-     "area": 148.9945,
-     "households": 1,
-     "priceMax": null
-    },
-    {
-     "type": "158.9937D",
-     "area": 158.9937,
-     "households": 1,
-     "priceMax": null
-    },
-    {
-     "type": "162.9999C",
-     "area": 162.9999,
-     "households": 4,
-     "priceMax": null
-    }
-   ]
-  },
   {
    "id": "2026910308-2026910308",
    "houseNo": "2026910308",
@@ -745,6 +622,33 @@
      "type": "100.8334A",
      "area": 100.8334,
      "households": 1,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910325-2026910325",
+   "houseNo": "2026910325",
+   "pblancNo": "2026910325",
+   "name": "더샵 트리센트(조합원 자격상실 세대분)",
+   "kind": "무순위",
+   "sido": "부산",
+   "address": "부산광역시 남구 문현동 334번지 일원",
+   "pblancDate": "2026-12-22",
+   "rceptStart": "2026-12-28",
+   "rceptEnd": "2026-12-28",
+   "winnerDate": "2026-12-31",
+   "contractStart": "2027-01-08",
+   "contractEnd": "2027-01-08",
+   "households": 2,
+   "developer": "문현마루지역주택조합",
+   "phone": "1600-3384",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.4817",
+     "area": 84.4817,
+     "households": 2,
      "priceMax": null
     }
    ]
