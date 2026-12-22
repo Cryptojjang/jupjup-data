@@ -1,34 +1,7 @@
 {
- "updatedAt": "2026-12-22 19:01",
+ "updatedAt": "2026-12-23 01:41",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026910308-2026910308",
-   "houseNo": "2026910308",
-   "pblancNo": "2026910308",
-   "name": "화성 향남 롯데캐슬 시그니처",
-   "kind": "무순위",
-   "sido": "경기",
-   "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-   "pblancDate": "2026-12-02",
-   "rceptStart": "2026-12-08",
-   "rceptEnd": "2026-12-08",
-   "winnerDate": "2026-12-11",
-   "contractStart": "2026-12-12",
-   "contractEnd": "2026-12-12",
-   "households": 37,
-   "developer": "신영부동산신탁 주식회사",
-   "phone": "1551-1542",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.4447D",
-     "area": 84.4447,
-     "households": 37,
-     "priceMax": null
-    }
-   ]
-  },
   {
    "id": "2026910310-2026910310",
    "houseNo": "2026910310",
@@ -676,6 +649,72 @@
      "type": "084.8861A",
      "area": 84.8861,
      "households": 156,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026930052-2026930052",
+   "houseNo": "2026930052",
+   "pblancNo": "2026930052",
+   "name": "평택지제역자이",
+   "kind": "불법행위 재공급",
+   "sido": "경기",
+   "address": "",
+   "pblancDate": "2026-12-23",
+   "rceptStart": "2026-12-28",
+   "rceptEnd": "2026-12-28",
+   "winnerDate": "2027-01-04",
+   "contractStart": "2027-01-12",
+   "contractEnd": "2027-01-12",
+   "households": 1,
+   "developer": "교보자산신탁(주)",
+   "phone": "070-7132-8174",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9807B",
+     "area": 84.9807,
+     "households": 48680,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910327-2026910327",
+   "houseNo": "2026910327",
+   "pblancNo": "2026910327",
+   "name": "해링턴 플레이스 문래",
+   "kind": "무순위",
+   "sido": "서울",
+   "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+   "pblancDate": "2026-12-23",
+   "rceptStart": "2026-12-28",
+   "rceptEnd": "2026-12-28",
+   "winnerDate": "2027-01-04",
+   "contractStart": "2027-01-09",
+   "contractEnd": "2027-01-09",
+   "households": 128,
+   "developer": "우리자산신탁 주식회사",
+   "phone": "02-3463-7774",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9409A",
+     "area": 84.9409,
+     "households": 56,
+     "priceMax": null
+    },
+    {
+     "type": "084.9708B",
+     "area": 84.9708,
+     "households": 33,
+     "priceMax": null
+    },
+    {
+     "type": "084.9894C",
+     "area": 84.9894,
+     "households": 39,
      "priceMax": null
     }
    ]
