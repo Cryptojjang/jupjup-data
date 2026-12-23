@@ -1,73 +1,7 @@
 {
- "updatedAt": "2026-12-23 18:49",
+ "updatedAt": "2026-12-24 01:31",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026910310-2026910310",
-   "houseNo": "2026910310",
-   "pblancNo": "2026910310",
-   "name": "계양신도시 카이브 유보라(AC3BL)",
-   "kind": "무순위",
-   "sido": "인천",
-   "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-   "pblancDate": "2026-12-04",
-   "rceptStart": "2026-12-09",
-   "rceptEnd": "2026-12-09",
-   "winnerDate": "2026-12-14",
-   "contractStart": "2026-12-17",
-   "contractEnd": "2026-12-17",
-   "households": 190,
-   "developer": "(주)반도건설",
-   "phone": "1800-0320",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.3473A",
-     "area": 84.3473,
-     "households": 170,
-     "priceMax": null
-    },
-    {
-     "type": "084.9714E",
-     "area": 84.9714,
-     "households": 20,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910309-2026910309",
-   "houseNo": "2026910309",
-   "pblancNo": "2026910309",
-   "name": "계양신도시 카이브 유보라(AC4BL)",
-   "kind": "무순위",
-   "sido": "인천",
-   "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-   "pblancDate": "2026-12-04",
-   "rceptStart": "2026-12-09",
-   "rceptEnd": "2026-12-09",
-   "winnerDate": "2026-12-14",
-   "contractStart": "2026-12-17",
-   "contractEnd": "2026-12-17",
-   "households": 176,
-   "developer": "(주)반도건설",
-   "phone": "1800-0320",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.3473A",
-     "area": 84.3473,
-     "households": 157,
-     "priceMax": null
-    },
-    {
-     "type": "084.9714E",
-     "area": 84.9714,
-     "households": 19,
-     "priceMax": null
-    }
-   ]
-  },
   {
    "id": "2026940271-2026940271",
    "houseNo": "2026940271",
@@ -742,6 +676,39 @@
      "type": "059.9445A",
      "area": 59.9445,
      "households": 45,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026930054-2026930054",
+   "houseNo": "2026930054",
+   "pblancNo": "2026930054",
+   "name": "동작 보라매역 프리센트",
+   "kind": "불법행위 재공급",
+   "sido": "서울",
+   "address": "",
+   "pblancDate": "2026-12-24",
+   "rceptStart": "2026-12-29",
+   "rceptEnd": "2026-12-30",
+   "winnerDate": "2027-01-05",
+   "contractStart": "2027-01-19",
+   "contractEnd": "2027-01-21",
+   "households": 2,
+   "developer": "대신자산신탁 주식회사",
+   "phone": "1577-4830",
+   "homepage": null,
+   "models": [
+    {
+     "type": "042.7600C",
+     "area": 42.76,
+     "households": 66100,
+     "priceMax": null
+    },
+    {
+     "type": "043.2110D",
+     "area": 43.211,
+     "households": 68700,
      "priceMax": null
     }
    ]
