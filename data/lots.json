@@ -1,64 +1,7 @@
 {
- "updatedAt": "2026-12-25 19:17",
+ "updatedAt": "2026-12-26 01:30",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940271-2026940271",
-   "houseNo": "2026940271",
-   "pblancNo": "2026940271",
-   "name": "두정역 푸르지오 그랑피크",
-   "kind": "임의공급",
-   "sido": "충남",
-   "address": "충청남도 천안시 서북구 성정동 511번지 일원",
-   "pblancDate": "2026-12-04",
-   "rceptStart": "2026-12-11",
-   "rceptEnd": "2026-12-11",
-   "winnerDate": "2026-12-16",
-   "contractStart": "2026-12-18",
-   "contractEnd": "2026-12-18",
-   "households": 50,
-   "developer": "주식회사 케이티앤지",
-   "phone": "1600-7710",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.9808A",
-     "area": 59.9808,
-     "households": 5,
-     "priceMax": 37600
-    },
-    {
-     "type": "059.9657B",
-     "area": 59.9657,
-     "households": 10,
-     "priceMax": 36500
-    },
-    {
-     "type": "074.9304",
-     "area": 74.9304,
-     "households": 5,
-     "priceMax": 44700
-    },
-    {
-     "type": "084.6795",
-     "area": 84.6795,
-     "households": 20,
-     "priceMax": 55300
-    },
-    {
-     "type": "101.9795",
-     "area": 101.9795,
-     "households": 5,
-     "priceMax": 60700
-    },
-    {
-     "type": "114.6527",
-     "area": 114.6527,
-     "households": 5,
-     "priceMax": 69000
-    }
-   ]
-  },
   {
    "id": "2026940269-2026940269",
    "houseNo": "2026940269",
