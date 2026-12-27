@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27 19:04",
+ "updatedAt": "2026-12-28 01:04",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
   {
@@ -652,6 +652,60 @@
      "type": "043.2110D",
      "area": 43.211,
      "households": 68700,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910329-2026910329",
+   "houseNo": "2026910329",
+   "pblancNo": "2026910329",
+   "name": "구미 파크원 데시앙",
+   "kind": "무순위",
+   "sido": "경북",
+   "address": "경상북도 구미시 도량동 산40-4번지 일원",
+   "pblancDate": "2026-12-28",
+   "rceptStart": "2027-01-04",
+   "rceptEnd": "2027-01-04",
+   "winnerDate": "2027-01-07",
+   "contractStart": "2027-01-14",
+   "contractEnd": "2027-01-14",
+   "households": 217,
+   "developer": "지엠파크 주식회사",
+   "phone": "054-443-1355",
+   "homepage": null,
+   "models": [
+    {
+     "type": "098.9841A",
+     "area": 98.9841,
+     "households": 217,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910322-2026910322",
+   "houseNo": "2026910322",
+   "pblancNo": "2026910322",
+   "name": "청계 노르웨이숲(15차)",
+   "kind": "무순위",
+   "sido": "서울",
+   "address": "서울특별시 중구 황학동 1756번지 일원",
+   "pblancDate": "2026-12-28",
+   "rceptStart": "2027-01-04",
+   "rceptEnd": "2027-01-05",
+   "winnerDate": "2027-01-08",
+   "contractStart": "2027-01-14",
+   "contractEnd": "2027-01-17",
+   "households": 10,
+   "developer": "황학동청계지역주택조합",
+   "phone": "1555-0807",
+   "homepage": null,
+   "models": [
+    {
+     "type": "039.6950",
+     "area": 39.695,
+     "households": 10,
      "priceMax": null
     }
    ]
