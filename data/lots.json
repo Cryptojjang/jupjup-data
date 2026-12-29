@@ -1,133 +1,7 @@
 {
- "updatedAt": "2026-12-29 19:46",
+ "updatedAt": "2026-12-30 02:11",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026940269-2026940269",
-   "houseNo": "2026940269",
-   "pblancNo": "2026940269",
-   "name": "풍무역세권 수자인 그라센트 2차(6차)",
-   "kind": "임의공급",
-   "sido": "경기",
-   "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
-   "pblancDate": "2026-12-09",
-   "rceptStart": "2026-12-11",
-   "rceptEnd": "2026-12-15",
-   "winnerDate": "2026-12-18",
-   "contractStart": "2026-12-19",
-   "contractEnd": "2026-12-19",
-   "households": 6,
-   "developer": "주식회사 비에스한양, 주식회사 비에스산업",
-   "phone": "1551-1710",
-   "homepage": null,
-   "models": [
-    {
-     "type": "105.2083",
-     "area": 105.2083,
-     "households": 6,
-     "priceMax": 82530
-    }
-   ]
-  },
-  {
-   "id": "2026910319-2026910319",
-   "houseNo": "2026910319",
-   "pblancNo": "2026910319",
-   "name": "남춘천 센트레빌",
-   "kind": "무순위",
-   "sido": "강원",
-   "address": "강원특별자치도 춘천시 효자동 681-12 일원",
-   "pblancDate": "2026-12-10",
-   "rceptStart": "2026-12-15",
-   "rceptEnd": "2026-12-15",
-   "winnerDate": "2026-12-18",
-   "contractStart": "2026-12-24",
-   "contractEnd": "2026-12-24",
-   "households": 119,
-   "developer": "(주)케이티에스테이트",
-   "phone": "033-253-3000",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.9960A",
-     "area": 59.996,
-     "households": 27,
-     "priceMax": null
-    },
-    {
-     "type": "084.9888A",
-     "area": 84.9888,
-     "households": 64,
-     "priceMax": null
-    },
-    {
-     "type": "084.9928E",
-     "area": 84.9928,
-     "households": 28,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910316-2026910316",
-   "houseNo": "2026910316",
-   "pblancNo": "2026910316",
-   "name": "연산 센텀 월드메르디앙",
-   "kind": "무순위",
-   "sido": "부산",
-   "address": "부산광역시 연제구 연산동 418-8(외1필지)",
-   "pblancDate": "2026-12-10",
-   "rceptStart": "2026-12-15",
-   "rceptEnd": "2026-12-15",
-   "winnerDate": "2026-12-18",
-   "contractStart": "2026-12-22",
-   "contractEnd": "2026-12-22",
-   "households": 10,
-   "developer": "연산동태광맨션가로주택정비사업조합",
-   "phone": "051-758-0900",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.6263",
-     "area": 59.6263,
-     "households": 10,
-     "priceMax": null
-    }
-   ]
-  },
-  {
-   "id": "2026910314-2026910314",
-   "houseNo": "2026910314",
-   "pblancNo": "2026910314",
-   "name": "천왕역 모아엘가 트레뷰(12차)",
-   "kind": "무순위",
-   "sido": "서울",
-   "address": "서울특별시 구로구 오리로 1165",
-   "pblancDate": "2026-12-10",
-   "rceptStart": "2026-12-15",
-   "rceptEnd": "2026-12-15",
-   "winnerDate": "2026-12-18",
-   "contractStart": "2026-12-21",
-   "contractEnd": "2026-12-21",
-   "households": 18,
-   "developer": "주식회사 이레에이치앤씨",
-   "phone": "02-6951-1232",
-   "homepage": null,
-   "models": [
-    {
-     "type": "084.5396A",
-     "area": 84.5396,
-     "households": 12,
-     "priceMax": null
-    },
-    {
-     "type": "084.8949B",
-     "area": 84.8949,
-     "households": 6,
-     "priceMax": null
-    }
-   ]
-  },
   {
    "id": "2026910317-2026910317",
    "houseNo": "2026910317",
@@ -463,6 +337,45 @@
      "type": "098.9841A",
      "area": 98.9841,
      "households": 217,
+     "priceMax": null
+    }
+   ]
+  },
+  {
+   "id": "2026910333-2026910333",
+   "houseNo": "2026910333",
+   "pblancNo": "2026910333",
+   "name": "더샵 천안라크원",
+   "kind": "무순위",
+   "sido": "충남",
+   "address": "충청남도 천안시 서북구 부대동 354번지 일원",
+   "pblancDate": "2026-12-30",
+   "rceptStart": "2027-01-04",
+   "rceptEnd": "2027-01-04",
+   "winnerDate": "2027-01-07",
+   "contractStart": "2027-01-09",
+   "contractEnd": "2027-01-09",
+   "households": 458,
+   "developer": "신한자산신탁 주식회사",
+   "phone": "1600-6833",
+   "homepage": null,
+   "models": [
+    {
+     "type": "084.9800A",
+     "area": 84.98,
+     "households": 181,
+     "priceMax": null
+    },
+    {
+     "type": "084.9800B",
+     "area": 84.98,
+     "households": 149,
+     "priceMax": null
+    },
+    {
+     "type": "118.7400",
+     "area": 118.74,
+     "households": 128,
      "priceMax": null
     }
    ]
