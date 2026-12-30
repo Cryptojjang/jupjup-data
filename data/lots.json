@@ -1,34 +1,7 @@
 {
- "updatedAt": "2026-12-30 19:34",
+ "updatedAt": "2026-12-31 01:57",
  "source": "한국부동산원 청약홈 APT 무순위/잔여세대 공개 공고",
  "items": [
-  {
-   "id": "2026910317-2026910317",
-   "houseNo": "2026910317",
-   "pblancNo": "2026910317",
-   "name": "형곡 센트럴 아테라",
-   "kind": "무순위",
-   "sido": "경북",
-   "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-   "pblancDate": "2026-12-11",
-   "rceptStart": "2026-12-16",
-   "rceptEnd": "2026-12-16",
-   "winnerDate": "2026-12-21",
-   "contractStart": "2026-12-29",
-   "contractEnd": "2026-12-29",
-   "households": 72,
-   "developer": "형곡3주공재건축정비사업조합",
-   "phone": "1551-3315",
-   "homepage": null,
-   "models": [
-    {
-     "type": "059.9883A",
-     "area": 59.9883,
-     "households": 72,
-     "priceMax": null
-    }
-   ]
-  },
   {
    "id": "2026910324-2026910324",
    "houseNo": "2026910324",
